@@ -1,9 +1,10 @@
-﻿Binaries/
-Build/
-DerivedDataCache/
-Intermediate/
-Saved/
-.vs/
-.vscode/
-Content/PostApocalypticSandbox/
-Content/StarterContent/
+﻿(
+echo Binaries/
+echo Build/
+echo DerivedDataCache/
+echo Intermediate/
+echo Saved/
+echo .vs/
+echo .vscode/
+echo Content/PostApocalypticSandbox/
+) > .gitignore
